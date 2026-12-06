@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сезон 1: справочник по дням</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Одна тёмная тема по выбору: колонка для телефона, сверху липкая строка дней, ниже дни подряд */
+:root{--bg:#121417;--panel:#1A1E22;--line:#2B3036;--text:#C9CEC6;--strong:#F4F6F1;--muted:#A9B0A6;--accent:#7FD43A;--warn:#FFB454;
+--display:Oswald,"Arial Narrow",Impact,sans-serif;--body:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.5 var(--body)}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 56px}
+h1,h2,h3,p,ul{margin:0;padding:0}
+b{font-weight:600;color:var(--strong)}
+a:focus-visible{outline:2px solid var(--strong);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{padding:28px 0 12px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--muted)}
+h1{font:700 40px/1.1 var(--display);text-transform:uppercase;color:var(--strong);text-wrap:balance;margin-top:4px}
+.lead{margin-top:8px;color:var(--muted);font-size:16px}
+</style>
+<header class="top">
+<div class="eyebrow">СЕЗОН 1 · НЕДЕЛЯ 1</div>
+<h1>Справочник по дням</h1>
+<p class="lead">Что делать в каждый из первых семи дней сезона. Выберите день.</p>
+</header>
+
+<style>
+.days{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.days a{display:flex;align-items:center;justify-content:center;height:44px;border-radius:10px;background:var(--panel);border:1px solid var(--line);color:var(--strong);font:600 20px/1 var(--display);text-decoration:none}
+.days a[aria-current="true"]{background:var(--accent);border-color:var(--accent);color:#121417}
+</style>
+<nav class="days" aria-label="Дни сезона">
+<a href="#day-1" aria-label="День 1">1</a>
+<a href="#day-2" aria-label="День 2">2</a>
+<a href="#day-3" aria-label="День 3">3</a>
+<a href="#day-4" aria-label="День 4">4</a>
+<a href="#day-5" aria-label="День 5">5</a>
+<a href="#day-6" aria-label="День 6">6</a>
+<a href="#day-7" aria-label="День 7">7</a>
+</nav>
+
+<style>
+.day{padding:32px 0 8px;scroll-margin-top:64px;display:flex;flex-direction:column;gap:20px}
+.day+.day{border-top:1px solid var(--line);margin-top:24px}
+.day h2{font:700 44px/1 var(--display);text-transform:uppercase;color:var(--accent)}
+.task{background:var(--accent);color:#121417;border-radius:14px;padding:16px 18px}
+.task span{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;margin-bottom:4px}
+.task p{font:600 22px/1.25 var(--display);text-wrap:balance}
+.task small{display:block;margin-top:4px;font-size:15px;font-weight:500}
+.group{display:flex;flex-direction:column;gap:10px}
+.group h3{display:flex;align-items:center;gap:12px;font:600 19px/1.2 var(--display);text-transform:uppercase;color:var(--strong)}
+.group h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.group ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.group li{position:relative;padding-left:20px}
+.group li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--accent)}
+.group.new h3{color:var(--warn)}
+.group.new li::before{background:var(--warn)}
+</style>
+
+<section class="day" id="day-1">
+<h2>День 1</h2>
+<div class="task"><span>ГЛАВНАЯ ЗАДАЧА</span><p>Построить 4 завода урановых кристаллов</p><small>5-й завод — если есть пропуск</small></div>
+<div class="group"><h3>Заводы</h3><ul>
+<li><b>Поднимите завод до 5 уровня</b> — откроется следующий.</li>
+<li>Когда построены все 4, <b>улучшайте их поровну</b>. Качать один до максимума невыгодно.</li>
+<li>Улучшайте <b>лабораторию</b> — она повышает сопротивление вирусу.</li>
+</ul></div>
+<div class="group"><h3>Класс</h3><ul>
+<li><b>Начните с Инженера.</b> Навык «Ускорить производство» — до максимума, включайте раз в сутки.</li>
+<li><b>На 20 уровне класса</b> смените его на Воина и качайте «Стойкость».</li>
+<li><b>Навыки Воина до 10 уровня</b> по порядку: Знание поля боя 1 → Удачная охота → Знание поля боя 2 → Боевое неистовство.</li>
+</ul></div>
+<div class="group"><h3>Бой</h3><ul>
+<li>Если зомби требует <b>сопротивление вирусу вдвое выше вашего</b> — победить его невозможно. Не нападайте.</li>
+<li>В общей атаке у всех считается <b>сопротивление лидера</b> — того, кто её собрал.</li>
+<li>Первым за день убейте <b>наблюдателя максимального уровня (190)</b> — дадут больше кристаллов. Зовите на помощь тех, кто онлайн.</li>
+<li>Для захвата первого оплота нужна <b>лаборатория 11 уровня</b>.</li>
+</ul></div>
+<div class="group"><h3>Заражение</h3><ul>
+<li><b>Задание на заражение:</b> сами бейте зомби, пока заражение не дойдёт до 100, — будет взрыв.</li>
+<li>Заразиться без траты энергии можно на <b>Гигантском захватчике</b>.</li>
+<li><b>Событие «Облучённая земля»</b> (1 час): взорвитесь сами и заразите 5 баз вокруг.</li>
+</ul></div>
+<div class="group new"><h3>Не забыть</h3><ul>
+<li>В <b>«Готовности к миссии»</b> раз в день меняйте этап на стройку — за неё дадут сундуки.</li>
+<li><b>Купон возвращения найма героя не тратьте</b> — он нужен для сезонных заданий.</li>
+<li>Новые места добычи пишите <b>в чат альянса</b>. Важнее всего нефть и кристаллы.</li>
+<li>Опыт класса каждый день можно получать на <b>мировом боссе</b>.</li>
+</ul></div>
+</section>
+
+<section class="day" id="day-2">
+<h2>День 2</h2>
+<div class="task"><span>ГЛАВНАЯ ЗАДАЧА</span><p>Пройти в радаре событие «Падение полицейского участка»</p></div>
+<div class="group"><h3>Радар</h3><ul>
+<li>Сразу зайдите в радар — там новое событие <b>«Падение полицейского участка»</b>.</li>
+<li>Его нужно пройти <b>3 раза</b>. Что отвечать — неважно, в конце дают много кристаллов.</li>
+<li><b>Кристаллы сразу вкладывайте в заводы.</b> Улучшайте все заводы поровну, по кругу.</li>
+</ul></div>
+<div class="group new"><h3>Заметки</h3><ul>
+<li><b>На осаде стало тяжелее</b> — учитывайте это.</li>
+<li>Пока идёт зачистка зомби возле объектов, <b>развернуть войска на заражённой земле не получится</b>. Сначала зомби должны выйти с объектов.</li>
+</ul></div>
+</section>
+
+<section class="day" id="day-3">
+<h2>День 3</h2>
+<div class="task"><span>ГЛАВНАЯ ЗАДАЧА</span><p>Пройти в радаре «Падение полицейского участка 2»</p></div>
+<div class="group"><h3>Радар</h3><ul>
+<li>Сразу зайдите в радар — там событие <b>«Падение полицейского участка 2»</b>.</li>
+<li>Делайте то же, что во 2-й день: пройдите событие (что отвечать — неважно), в конце дадут много кристаллов.</li>
+<li>Кристаллы сразу вкладывайте в заводы. Улучшайте все заводы поровну, по кругу.</li>
+</ul></div>
+</section>
+
+<section class="day" id="day-4">
+<h2>День 4</h2>
+<div class="task"><span>ГЛАВНАЯ ЗАДАЧА</span><p>Пройти в радаре «Падение полицейского участка 3»</p></div>
+<div class="group"><h3>Радар</h3><ul>
+<li>Сразу зайдите в радар — там событие <b>«Падение полицейского участка 3»</b>.</li>
+<li>Делайте то же, что во 2-й день: пройдите событие (что отвечать — неважно), в конце дадут много кристаллов.</li>
+<li>Кристаллы сразу вкладывайте в заводы. Улучшайте все заводы поровну, по кругу.</li>
+</ul></div>
+<div class="group new"><h3>Новое: винтовка Монро</h3><ul>
+<li>Открылось событие <b>«Тактическая винтовка Монро»</b> — это новая вкладка в карточке героя.</li>
+<li>Если собираетесь улучшать винтовку — <b>не тратьте книги навыков в четверг</b>. Они пойдут на новые уровни навыков Монро.</li>
+<li>В магазине мутантов появились <b>универсальные фрагменты</b> для этой винтовки.</li>
+</ul></div>
+</section>
+
+<section class="day" id="day-5">
+<h2>День 5</h2>
+<div class="task"><span>ГЛАВНАЯ ЗАДАЧА</span><p>Пройти в радаре «Падение полицейского участка 4»</p></div>
+<div class="group"><h3>Радар</h3><ul>
+<li>Сразу зайдите в радар — там событие <b>«Падение полицейского участка 4»</b>.</li>
+<li>Делайте то же, что во 2-й день: пройдите событие (что отвечать — неважно), в конце дадут много кристаллов.</li>
+<li>Кристаллы сразу вкладывайте в заводы. Улучшайте все заводы поровну, по кругу.</li>
+</ul></div>
+<div class="group new"><h3>Новое: наём героев</h3><ul>
+<li>Через 6 дней можно будет <b>выбрать, какой набор из 10 фрагментов</b> дадут после 200 наймов.</li>
+<li>Поэтому <b>в этот четверг карты найма не тратьте</b> — приберегите их.</li>
+</ul></div>
+</section>
+
+<section class="day" id="day-6">
+<h2>День 6</h2>
+<div class="task"><span>ГЛАВНАЯ ЗАДАЧА</span><p>Пройти в радаре «Падение полицейского участка 5»</p></div>
+<div class="group"><h3>Радар</h3><ul>
+<li>Сразу зайдите в радар — там событие <b>«Падение полицейского участка 5»</b>.</li>
+<li>Делайте то же, что во 2-й день: пройдите событие (что отвечать — неважно), в конце дадут много кристаллов.</li>
+<li>Кристаллы сразу вкладывайте в заводы. Улучшайте все заводы поровну, по кругу.</li>
+</ul></div>
+<div class="group new"><h3>Новое: альянс</h3><ul>
+<li>На вкладке альянса открылся <b>«Сезонный вклад»</b> — через него можно раздавать сундуки участникам альянса.</li>
+</ul></div>
+</section>
+
+<section class="day" id="day-7">
+<h2>День 7</h2>
+<div class="task"><span>ГЛАВНАЯ ЗАДАЧА</span><p>Пройти в радаре следующую часть «Падения полицейского участка»</p></div>
+<div class="group"><h3>Радар</h3><ul>
+<li>Сразу зайдите в радар — там очередная часть события <b>«Падение полицейского участка»</b>.</li>
+<li>Делайте то же, что во 2-й день: пройдите событие (что отвечать — неважно), в конце дадут много кристаллов.</li>
+<li>Кристаллы сразу вкладывайте в заводы. Улучшайте все заводы поровну, по кругу.</li>
+</ul></div>
+<div class="group new"><h3>Новое: обмен уровней героев</h3><ul>
+<li>На вкладке 1 сезона появился <b>обмен уровней героев</b>.</li>
+<li>На старых серверах он почти не нужен: золотые герои там уже прокачаны <b>до 150 уровня</b>.</li>
+</ul></div>
+</section>
+
+</div>
+<script>
+// Подсвечивает в строке дней тот день, который сейчас на экране
+(function(){
+  var links={};document.querySelectorAll('.days a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+  function mark(id){for(var k in links)links[k].setAttribute('aria-current',k===id?'true':'false')}
+  mark('day-1');
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)mark(e.target.id)})},{rootMargin:'-70px 0px -75% 0px'});
+  document.querySelectorAll('.day').forEach(function(s){io.observe(s)});
+})();
+</script>
+</body>
+</html>
